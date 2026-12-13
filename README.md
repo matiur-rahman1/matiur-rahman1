@@ -35,7 +35,7 @@
 <br/><br/>
 
 <!-- 7. LIVE CONTRIBUTION ACTIVITY AREA GRAPH -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=matiur-rahman1&bg_color=0d1117&color=f59e0b&line=fbbf24&point=ffffff&area=true&area_color=f59e0b&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="100%"/>
+<img src="./assets/activity_graph.svg" alt="Contribution Activity Graph" width="100%"/>
 
 </div>
 
