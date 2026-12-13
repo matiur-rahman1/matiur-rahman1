@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="MD Matiur Rahman Hero Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="330" rx="18" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="327" rx="17" fill="none" stroke="#f59e0b" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Subtle grid dots -->
+  <circle cx="840" cy="40" r="2" fill="#f59e0b" opacity="0.4"/>
+  <circle cx="860" cy="40" r="2" fill="#38bdf8" opacity="0.4"/>
+  <circle cx="820" cy="40" r="2" fill="#10b981" opacity="0.4"/>
+
+  <!-- Left orbiting emblem -->
+  <circle cx="145" cy="165" r="122" fill="url(#glowCenter)"/>
+  <circle cx="145" cy="165" r="106" fill="none" stroke="#30363d" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <circle cx="145" cy="165" r="74" fill="none" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.4"/>
+  <circle cx="145" cy="165" r="46" fill="#161b22" stroke="url(#goldGrad)" stroke-width="2.5"/>
+  <text x="145" y="173" text-anchor="middle" fill="url(#goldGrad)" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">MR</text>
+  <circle cx="201.7" cy="117.4" r="14" fill="#161b22" stroke="#f59e0b" stroke-width="2"/><text x="201.7" y="121.4" text-anchor="middle" fill="#f59e0b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">Py</text><circle cx="157.8" cy="237.9" r="14" fill="#161b22" stroke="#38bdf8" stroke-width="2"/><text x="157.8" y="241.9" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">AI</text><circle cx="75.5" cy="139.7" r="14" fill="#161b22" stroke="#10b981" stroke-width="2"/><text x="75.5" y="143.7" text-anchor="middle" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">CV</text><circle cx="244.6" cy="201.3" r="14" fill="#161b22" stroke="#fbbf24" stroke-width="2"/><text x="244.6" y="205.3" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">ERP</text><circle cx="63.8" cy="233.1" r="14" fill="#161b22" stroke="#a855f7" stroke-width="2"/><text x="63.8" y="237.1" text-anchor="middle" fill="#a855f7" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">ML</text><circle cx="126.6" cy="60.6" r="14" fill="#161b22" stroke="#f97316" stroke-width="2"/><text x="126.6" y="64.6" text-anchor="middle" fill="#f97316" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">DB</text>
+
+  <!-- Right content -->
+  <text x="295" y="66" fill="#f59e0b" font-family="Consolas, monospace" font-size="13" font-weight="600">&gt; whoami --researcher --developer</text>
+  <text x="295" y="108" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="800">MD Matiur Rahman</text>
+  <text x="295" y="138" fill="url(#goldGrad)" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">AI Researcher &amp; Python / Odoo 18 Developer</text>
+
+  <text x="295" y="172" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">BEng CS&amp;T, Nantong University (2022–2026)  ·  Incoming Master's @ NPU (CSC)</text>
+  <text x="295" y="195" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">Former Odoo Developer Intern @ Daffodil Software Limited</text>
+  <text x="295" y="218" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="13">Focus: Explainable Deep Learning · Adversarial Robustness · ERP &amp; Full-Stack Systems</text>
+
+  <!-- 4 Stat Counters -->
+  <g transform="translate(295, 240)">
+    <rect x="0" y="0" width="125" height="62" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="16" y="29" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">12</text>
+    <text x="16" y="49" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Public Repos</text>
+
+    <rect x="138" y="0" width="125" height="62" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="154" y="29" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">73</text>
+    <text x="154" y="49" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Yearly Contribs</text>
+
+    <rect x="276" y="0" width="125" height="62" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="292" y="29" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">62</text>
+    <text x="292" y="49" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Total Commits</text>
+
+    <rect x="414" y="0" width="145" height="62" rx="10" fill="#161b22" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="430" y="29" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">HSK 4</text>
+    <text x="430" y="49" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Bilingual EN / ZH</text>
+  </g>
+</svg>
