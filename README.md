@@ -15,6 +15,11 @@
 
 <br/><br/>
 
+<!-- 3B. ANIMATED ML / DEEP LEARNING MODELS ACROSS 3 PAPERS -->
+<img src="./assets/ml_models.svg" alt="ML and Deep Learning Models Across Research Papers" width="100%"/>
+
+<br/><br/>
+
 <!-- 4. ANIMATED GITHUB STATS & MOST USED LANGUAGES -->
 <img src="./assets/stats_languages.svg" alt="Animated GitHub Stats and Most Used Languages" width="100%"/>
 
@@ -46,7 +51,8 @@
 | Project / Publication | Domain | Highlights |
 |---|---|---|
 | [**explainable-scene-recognition**](https://github.com/matiur-rahman1/explainable-scene-recognition) | Deep Learning · XAI · Robustness | Cross-paradigm benchmark (ResNet-50, EfficientNet-B0, ConvNeXt-Tiny, Swin-Tiny, CLIP ViT-B/16), **VG-LayerCAM** & **SAC-PGD-AT** |
-| [**explain-my-prediction**](https://github.com/matiur-rahman1/explain-my-prediction) | Explainable ML · Streamlit | Interactive SHAP medical prediction explainer with scikit-learn |
+| [**explain-my-prediction**](https://github.com/matiur-rahman1/explain-my-prediction) | Explainable ML · Streamlit | Interactive SHAP medical prediction explainer (Gradient Boosting, Random Forest, Logistic Regression) |
+| [**causal-lens**](https://github.com/matiur-rahman1/causal-lens) | Causal AI · Python | Observational causal effect estimation, assumption checks, and sensitivity analysis |
 | [**CareBridge Hospital & Clinic**](https://github.com/matiur-rahman1/CareBridge-Hospital-Clinic-Management-System) | Django · React | Full-stack hospital & clinic management platform |
 | [**Clinic Management System**](https://github.com/matiur-rahman1/Clinic_management-) | Python · Software Engineering | Custom clinic workflow platform (patient, doctor, appointment, prescription & portal) |
 | [**StockSense**](https://github.com/matiur-rahman1/StockSense) | Python · Streamlit | Inventory and sales analytics management system |
