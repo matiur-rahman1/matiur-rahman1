@@ -20,6 +20,11 @@
 
 <br/><br/>
 
+<!-- 3C. ANIMATED RESEARCH & PUBLICATIONS SHOWCASE -->
+<img src="./assets/publications.svg" alt="Research and Publications Showcase" width="100%"/>
+
+<br/><br/>
+
 <!-- 4. ANIMATED GITHUB STATS & MOST USED LANGUAGES -->
 <img src="./assets/stats_languages.svg" alt="Animated GitHub Stats and Most Used Languages" width="100%"/>
 
