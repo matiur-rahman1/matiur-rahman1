@@ -1,114 +1,64 @@
-# Hi, I'm MD Matiur Rahman 👋
+<div align="center">
 
-### Python & Odoo Developer | Computer Science Graduate
+<!-- 1. HERO BANNER -->
+<img src="./assets/hero.svg" alt="MD Matiur Rahman Hero Banner" width="100%"/>
 
-I'm a Computer Science and Technology graduate from **Nantong University, China**, with hands-on experience in Python-based ERP development at **Daffodil Software Limited**.
+<br/><br/>
 
-I enjoy building software solutions, customizing ERP systems, working with databases, and exploring new technologies. I'm particularly interested in backend development, business automation, and Artificial Intelligence.
+<!-- 2. INTERACTIVE CHAT-STYLE ABOUT ME -->
+<img src="./assets/about_chat.svg" alt="About Me Chat Card" width="100%"/>
 
+<br/><br/>
 
+<!-- 3. TECH STACK -->
+<img src="./assets/tech_stack.svg" alt="Tech Stack" width="100%"/>
 
-### 👨‍💻 About Me
+<br/><br/>
 
-- 🎓 BEng in Computer Science & Technology — Nantong University, China.
-- 💼 Former Odoo Developer Intern at Daffodil Software Limited.
-- 🐍 Experienced in Python and Odoo ERP development.
-- 🗄️ Working with PostgreSQL and database-driven applications.
-- 🔧 Familiar with Odoo ORM, XML Views, and QWeb.
-- 📚 Interested in AI, Machine Learning, and Cybersecurity Research.
-- 🌏 Based in Bangladesh.
+<!-- 4. GITHUB STATS & MOST USED LANGUAGES -->
+<img src="./assets/stats_languages.svg" alt="GitHub Stats and Most Used Languages" width="100%"/>
 
+<br/><br/>
 
+<!-- 5. LIVE GITHUB STREAK STATS -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=matiur-rahman1&theme=dark&background=0d1117&border=30363d&stroke=30363d&ring=f59e0b&fire=f59e0b&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=fbbf24&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak Stats" width="100%"/>
 
-### 🛠️ Technical Skills
+<br/><br/>
 
-**Programming Languages**
-- Python, Java, C, C++, C#
+<!-- 6. ANIMATED PAC-MAN CONTRIBUTION GRAPH -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matiur-rahman1/matiur-rahman1/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matiur-rahman1/matiur-rahman1/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/matiur-rahman1/matiur-rahman1/output/pacman-contribution-graph-dark.svg" width="100%"/>
+</picture>
 
-**Odoo & ERP Development**
-- Odoo ORM
-- XML Views
-- QWeb Reports
-- Sales, Project, Inventory, HR & Response Modules
+<br/><br/>
 
-**Database & Data Analysis**
-- PostgreSQL, SQL
-- Pandas, NumPy
+<!-- 7. LIVE CONTRIBUTION ACTIVITY AREA GRAPH -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=matiur-rahman1&bg_color=0d1117&color=f59e0b&line=fbbf24&point=ffffff&area=true&area_color=f59e0b&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="100%"/>
 
-**Tools & Technologies**
-- Git, Linux, MATLAB
+</div>
 
+---
 
+### Featured Projects & Research
 
-### 💼 Professional Experience
+| Project / Publication | Domain | Highlights |
+|---|---|---|
+| [**explainable-scene-recognition**](https://github.com/matiur-rahman1/explainable-scene-recognition) | Deep Learning · XAI · Robustness | Cross-paradigm benchmark (ResNet-50, EfficientNet-B0, ConvNeXt-Tiny, Swin-Tiny, CLIP ViT-B/16), **VG-LayerCAM** & **SAC-PGD-AT** |
+| [**explain-my-prediction**](https://github.com/matiur-rahman1/explain-my-prediction) | Explainable ML · Streamlit | Interactive SHAP medical prediction explainer with scikit-learn |
+| [**Clinic_management-**](https://github.com/matiur-rahman1/Clinic_management-) | Odoo 18 · ERP | Custom Odoo 18 clinic workflow (patient, doctor, appointment, prescription, portal) |
+| [**CareBridge Hospital & Clinic**](https://github.com/matiur-rahman1/CareBridge-Hospital-Clinic-Management-System) | Django · React | Full-stack hospital & clinic management platform |
+| [**StockSense**](https://github.com/matiur-rahman1/StockSense) | Python · Streamlit | Inventory and sales analytics management system |
+| [**Phishing Detection XAI (JCS 2025)**](https://doi.org/10.32604/jcs.2025.074737) | Cybersecurity · XAI | *Journal of Cyber Security*, DOI: `10.32604/jcs.2025.074737` |
+| **Causal AI in Noisy Datasets (2025)** | Causal Discovery | Automated causal discovery preprint (`10.21203/rs.3.rs-6688070/v1`) |
 
-**Odoo Developer Intern — Daffodil Software Limited**
+---
 
-- Developed and customized Odoo modules using Python.
-- Worked with Odoo ORM, XML views, and QWeb reports.
-- Extended models, fields, views, and business workflows.
-- Worked across Sales, Project, Inventory, HR, and Response modules.
-- Used PostgreSQL and Git in a professional development environment.
+<div align="center">
 
+[![Email](https://img.shields.io/badge/Email-matiurrahman1353%40gmail.com-f59e0b?style=for-the-badge&logo=gmail&logoColor=0d1117)](mailto:matiurrahman1353@gmail.com)
+[![Nantong University](https://img.shields.io/badge/BEng%20CS%26T-Nantong%20University-161b22?style=for-the-badge&logo=academia&logoColor=f59e0b)](https://github.com/matiur-rahman1)
+[![NPU](https://img.shields.io/badge/Incoming%20MS-NPU%20(CSC)-161b22?style=for-the-badge&logo=googlescholar&logoColor=38bdf8)](https://github.com/matiur-rahman1)
 
-
-### 🚀 Projects
-
-**1. Clinic Management System — Odoo 18**
-- Developed a custom clinic management solution.
-- Implemented patient, doctor, appointment, and prescription management.
-- Created patient portal functionality.
-- Integrated appointment booking and patient dashboards.
-
-**2. Arduino-Based Adaptive Day-Night Scene System**
-- Developed an Arduino and Unity-based interactive environment.
-- Used LDR and DHT22 sensors to collect environmental data.
-- Integrated sensor data with Unity 3D using serial communication.
-- Implemented dynamic lighting and weather effects.
-
-**3. Library Management System — Java**
-- Developed a console-based application using OOP principles.
-- Implemented book borrowing and returning workflows.
-- Used file-based data persistence.
-
-**4. Sales Data Analysis Tool — Python**
-- Used Pandas and NumPy to clean and analyze sales data.
-- Generated structured tabular reports.
-
-
-### 📄 Research & Publications
-
-**Explainable Machine Learning for Phishing Detection: Bridging Technical Efficacy and Legal Accountability in Cyberspace Security**
-
-- Published in Journal of Cyber Security.
-- DOI: [10.32604/jcs.2025.074737](https://doi.org/10.32604/jcs.2025.074737)
-
-**Causal AI for Data Scientists: A Framework to Automate Discovery of Causal Relationships in Noisy Datasets**
-
-- Research publication, 2025.
-
-
-
-🎓 Education
-
-**BEng in Computer Science & Technology** 
-Nantong University, China  
-2022 – 2026 | GPA: 3.34/4.00 Average score 81.46%
-
-
-
-🌐 Languages
-
-- Bengali — Native
-- English — Fluent
-- Chinese — HSK 4
-- Hindi
-
-📫 Connect With Me
-
-Email: matiurrahman1353@gmail.com
-LinkedIn: MD Matiur Rahman
-
-
-
-⭐ *Always learning, building, and exploring new technologies.*
+</div>
