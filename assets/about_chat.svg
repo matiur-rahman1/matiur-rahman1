@@ -76,8 +76,8 @@
     <text x="38" y="250" fill="#e5e7eb" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">And right now?</text>
   </g>
   <g class="msg m8">
-    <rect x="300" y="228" width="576" height="34" rx="14" fill="#fbbf24"/>
-    <text x="316" y="250" fill="#0d1117" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Benchmarking CNN/ViT/CLIP faithfulness &amp; robustness for Neurocomputing &amp; ACL 2027.</text>
+    <rect x="242" y="228" width="634" height="34" rx="14" fill="#fbbf24"/>
+    <text x="258" y="250" fill="#0d1117" font-family="Segoe UI, Arial, sans-serif" font-size="12.3" font-weight="700">Software Development Intern &amp; benchmarking CNN/ViT/CLIP for Neurocomputing &amp; ACL 2027.</text>
   </g>
 
   <!-- Footer bar -->
