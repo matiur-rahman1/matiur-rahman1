@@ -1,7 +1,19 @@
 <div align="center">
 
+<a href="https://orcid.org/0009-0002-1525-2879"><img src="https://img.shields.io/badge/ORCID-0009--0002--1525--2879-a6ce39?style=flat-square&logo=orcid&logoColor=0d1117" alt="ORCID"/></a>
+<a href="https://linkedin.com/in/matiur001353"><img src="https://img.shields.io/badge/LinkedIn-matiur001353-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://doi.org/10.32604/jcs.2025.074737"><img src="https://img.shields.io/badge/J._Cyber_Security-Published_2025-10b981?style=flat-square" alt="JCS 2025"/></a>
+<a href="mailto:matiurrahman@stmail.ntu.edu.cn"><img src="https://img.shields.io/badge/Email-matiurrahman%40stmail.ntu.edu.cn-f59e0b?style=flat-square" alt="Email"/></a>
+
+<br/><br/>
+
 <!-- 1. ANIMATED HERO BANNER -->
 <img src="./assets/hero.svg" alt="MD Matiur Rahman Animated Hero Banner" width="100%"/>
+
+<br/><br/>
+
+<!-- 1B. VERIFIED QUANTITATIVE HIGHLIGHTS -->
+<img src="./assets/research_highlights.svg" alt="Verified Quantitative Research Highlights" width="100%"/>
 
 <br/><br/>
 
