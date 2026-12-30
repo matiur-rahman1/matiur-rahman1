@@ -1,45 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-label="Research and Publications Showcase">
-  <rect width="900" height="292" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="436" viewBox="0 0 900 436" role="img" aria-label="Research and Publications Showcase">
+  <rect width="900" height="436" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
   <text x="26" y="36" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">Research &amp; Publications</text>
-  <text x="874" y="36" text-anchor="end" fill="#fbbf24" font-family="Consolas, monospace" font-size="12">peer-reviewed · open-source code</text>
-  
+  <text x="874" y="36" text-anchor="end" fill="#fbbf24" font-family="Consolas, monospace" font-size="12">1 published · 3 SCIE submitted · 4 DOI preprints · open-source code</text>
+
   <g>
-    <rect x="24" y="64" width="852" height="58" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1">
+    <rect x="24" y="60" width="852" height="58" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1">
       <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="4s" begin="0.0s" repeatCount="indefinite"/>
     </rect>
-    <rect x="24" y="64" width="4.5" height="58" rx="2" fill="#10b981"/>
-    <rect x="40" y="81" width="86" height="24" rx="6" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-width="1"/>
-    <circle cx="53" cy="93" r="3.2" fill="#10b981">
+    <rect x="24" y="60" width="4.5" height="58" rx="2" fill="#10b981"/>
+    <rect x="40" y="77" width="92" height="24" rx="6" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-width="1"/>
+    <circle cx="53" cy="89" r="3.2" fill="#10b981">
       <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" begin="0.0s" repeatCount="indefinite"/>
     </circle>
-    <text x="89" y="97" text-anchor="middle" fill="#10b981" font-family="Consolas, monospace" font-size="10.2" font-weight="700">PUBLISHED</text>
-    <text x="142" y="88" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13.2" font-weight="700">Explainable Machine Learning for Phishing Detection: Technical Efficacy &amp; Legal Accountability</text>
-    <text x="142" y="108" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11">Journal of Cyber Security · Dec 2025 · DOI: 10.32604/jcs.2025.074737 · Models: XGBoost, RF, GB, SHAP, LIME</text>
+    <text x="92" y="93" text-anchor="middle" fill="#10b981" font-family="Consolas, monospace" font-size="10.2" font-weight="700">PUBLISHED</text>
+    <text x="148" y="84" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13.2" font-weight="700">Explainable Machine Learning for Phishing Detection: Technical Efficacy &amp; Legal Accountability</text>
+    <text x="148" y="104" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11">Journal of Cyber Security · Dec 2025 · DOI: 10.32604/jcs.2025.074737 · XGBoost, RF, SHAP, LIME</text>
   </g>
+
   <g>
-    <rect x="24" y="136" width="852" height="58" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1">
-      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+    <rect x="24" y="130" width="852" height="58" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="4s" begin="0.6s" repeatCount="indefinite"/>
     </rect>
-    <rect x="24" y="136" width="4.5" height="58" rx="2" fill="#38bdf8"/>
-    <rect x="40" y="153" width="86" height="24" rx="6" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1"/>
-    <circle cx="53" cy="165" r="3.2" fill="#38bdf8">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+    <rect x="24" y="130" width="4.5" height="58" rx="2" fill="#f59e0b"/>
+    <rect x="40" y="147" width="92" height="24" rx="6" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="1"/>
+    <circle cx="53" cy="159" r="3.2" fill="#f59e0b">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" begin="0.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="89" y="169" text-anchor="middle" fill="#38bdf8" font-family="Consolas, monospace" font-size="10.2" font-weight="700">PREPRINT</text>
-    <text x="142" y="160" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13.2" font-weight="700">Causal AI for Data Scientists: Automating Causal Discovery in Noisy Datasets</text>
-    <text x="142" y="180" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11">Research Square · May 2025 · DOI: 10.21203/rs.3.rs-6688070/v1 · Methods: Causal Graphs, ATE, Sensitivity Checks</text>
+    <text x="92" y="163" text-anchor="middle" fill="#f59e0b" font-family="Consolas, monospace" font-size="10.2" font-weight="700">SCIE Q1</text>
+    <text x="148" y="154" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13.2" font-weight="700">Grad-CAM Failure on Swin Transformers Is a Hook-Placement Artifact &amp; Attribution Regularizer</text>
+    <text x="148" y="174" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11">Eng. Appl. Artif. Intell. (Elsevier) · Submitted (EAAI-26-43192) · VG-LayerCAM, SAC-PGD-AT, AutoAttack</text>
   </g>
+
   <g>
-    <rect x="24" y="208" width="852" height="58" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1">
-      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+    <rect x="24" y="200" width="852" height="58" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="4s" begin="1.2s" repeatCount="indefinite"/>
     </rect>
-    <rect x="24" y="208" width="4.5" height="58" rx="2" fill="#f59e0b"/>
-    <rect x="40" y="225" width="86" height="24" rx="6" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="1"/>
-    <circle cx="53" cy="237" r="3.2" fill="#f59e0b">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" begin="1.0s" repeatCount="indefinite"/>
+    <rect x="24" y="200" width="4.5" height="58" rx="2" fill="#f59e0b"/>
+    <rect x="40" y="217" width="92" height="24" rx="6" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="1"/>
+    <circle cx="53" cy="229" r="3.2" fill="#f59e0b">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" begin="0.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="89" y="241" text-anchor="middle" fill="#f59e0b" font-family="Consolas, monospace" font-size="10.2" font-weight="700">IN PREP</text>
-    <text x="142" y="232" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13.2" font-weight="700">Explainable Deep Learning for Scene Classification &amp; Attribution-Consistent Defense</text>
-    <text x="142" y="252" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11">Target: Neurocomputing · 5 Backbones (ResNet-50, EfficientNet-B0, ConvNeXt-Tiny, Swin-Tiny, CLIP) · VG-LayerCAM &amp; SAC-PGD-AT</text>
+    <text x="92" y="233" text-anchor="middle" fill="#f59e0b" font-family="Consolas, monospace" font-size="10.2" font-weight="700">SCIE Q2</text>
+    <text x="148" y="224" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13.2" font-weight="700">GeoCalib-TTA: Debiased &amp; Calibrated Cache Adaptation for Training-Free VLM Recognition</text>
+    <text x="148" y="244" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11">Applied Intelligence (Springer) · Submitted (APIN-D-26-20745) · CLIP, OpenCLIP, SigLIP, OOD Safety</text>
+  </g>
+
+  <g>
+    <rect x="24" y="270" width="852" height="58" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="4s" begin="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="24" y="270" width="4.5" height="58" rx="2" fill="#f59e0b"/>
+    <rect x="40" y="287" width="92" height="24" rx="6" fill="#f59e0b" fill-opacity="0.16" stroke="#f59e0b" stroke-width="1"/>
+    <circle cx="53" cy="299" r="3.2" fill="#f59e0b">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="92" y="303" text-anchor="middle" fill="#f59e0b" font-family="Consolas, monospace" font-size="10.2" font-weight="700">SCIE</text>
+    <text x="148" y="294" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13.2" font-weight="700">WaveGate-CP: Orthonormal Wavelet-Spectral Gating &amp; Shift-Stratified Conformal Prediction</text>
+    <text x="148" y="314" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11">Signal, Image &amp; Video Processing (Springer) · Submitted (rs-12185049) · 2D Haar DWT, Remote Sensing</text>
+  </g>
+
+  <g>
+    <rect x="24" y="340" width="852" height="72" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="4s" begin="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="24" y="340" width="4.5" height="72" rx="2" fill="#38bdf8"/>
+    <rect x="40" y="364" width="92" height="24" rx="6" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1"/>
+    <circle cx="53" cy="376" r="3.2" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="92" y="380" text-anchor="middle" fill="#38bdf8" font-family="Consolas, monospace" font-size="10.0" font-weight="700">PREPRINTS</text>
+    <text x="148" y="363" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" font-weight="700">4 DOI-Indexed Preprints &amp; 1 CCF-A Manuscript in Preparation (ACL 2027 NetRed)</text>
+    <text x="148" y="382" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10.8">Preprints.org (MS-NAS XAI, 2026) · Research Square (DDCF-Net -6 dB SNR Fusion, 2026)</text>
+    <text x="148" y="399" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10.8">Zenodo (Biomedical Calibration &amp; XAI, 2026) · Research Square (Causal AI, May 2025)</text>
   </g>
 </svg>

@@ -49,9 +49,9 @@ def fetch_stats():
 def update_hero(repos: int, contribs: int, commits: int):
     p = ASSETS / "hero.svg"
     txt = p.read_text(encoding="utf-8")
-    txt = re.sub(r'(<text x="15" y="31"[^>]*>)\d+(</text>\s*<text x="15" y="52"[^>]*>Public Repos</text>)', rf"\\g<1>{repos}\\g<2>", txt)
-    txt = re.sub(r'(<text x="145" y="31"[^>]*>)\d+(</text>\s*<text x="145" y="52"[^>]*>Yearly Contribs</text>)', rf"\\g<1>{contribs}\\g<2>", txt)
-    txt = re.sub(r'(<text x="275" y="31"[^>]*>)\d+(</text>\s*<text x="275" y="52"[^>]*>Total Commits</text>)', rf"\\g<1>{commits}\\g<2>", txt)
+    txt = re.sub(r'(<text x="15" y="31"[^>]*>)\d+(</text>\s*<text x="15" y="52"[^>]*>Public Repos</text>)', rf"\g<1>{repos}\g<2>", txt)
+    txt = re.sub(r'(<text x="145" y="31"[^>]*>)\d+(</text>\s*<text x="145" y="52"[^>]*>Yearly Contribs</text>)', rf"\g<1>{contribs}\g<2>", txt)
+    txt = re.sub(r'(<text x="275" y="31"[^>]*>)\d+(</text>\s*<text x="275" y="52"[^>]*>Total Commits</text>)', rf"\g<1>{commits}\g<2>", txt)
     p.write_text(txt, encoding="utf-8")
 
 

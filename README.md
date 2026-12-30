@@ -15,7 +15,7 @@
 
 <br/><br/>
 
-<!-- 3B. ANIMATED ML / DEEP LEARNING MODELS ACROSS 3 PAPERS -->
+<!-- 3B. ANIMATED ML / DEEP LEARNING MODELS ACROSS RESEARCH -->
 <img src="./assets/ml_models.svg" alt="ML and Deep Learning Models Across Research Papers" width="100%"/>
 
 <br/><br/>
@@ -51,25 +51,36 @@
 
 ---
 
-### Featured Projects & Research
+### Research Repositories & Publications
 
-| Project / Publication | Domain | Highlights |
+| Repository / Publication | Venue / Domain | Highlights |
 |---|---|---|
-| [**explainable-scene-recognition**](https://github.com/matiur-rahman1/explainable-scene-recognition) | Deep Learning · XAI · Robustness | Cross-paradigm benchmark (ResNet-50, EfficientNet-B0, ConvNeXt-Tiny, Swin-Tiny, CLIP ViT-B/16), **VG-LayerCAM** & **SAC-PGD-AT** |
-| [**explain-my-prediction**](https://github.com/matiur-rahman1/explain-my-prediction) | Explainable ML · Streamlit | Interactive SHAP medical prediction explainer (Gradient Boosting, Random Forest, Logistic Regression) |
-| [**causal-lens**](https://github.com/matiur-rahman1/causal-lens) | Causal AI · Python | Observational causal effect estimation, assumption checks, and sensitivity analysis |
-| [**CareBridge Hospital & Clinic**](https://github.com/matiur-rahman1/CareBridge-Hospital-Clinic-Management-System) | Django · React | Full-stack hospital & clinic management platform |
-| [**Clinic Management System**](https://github.com/matiur-rahman1/Clinic_management-) | Python · Software Engineering | Custom clinic workflow platform (patient, doctor, appointment, prescription & portal) |
-| [**StockSense**](https://github.com/matiur-rahman1/StockSense) | Python · Streamlit | Inventory and sales analytics management system |
-| [**Phishing Detection XAI (JCS 2025)**](https://doi.org/10.32604/jcs.2025.074737) | Cybersecurity · XAI | *Journal of Cyber Security*, DOI: `10.32604/jcs.2025.074737` |
-| **Causal AI in Noisy Datasets (2025)** | Causal Discovery | Automated causal discovery preprint (`10.21203/rs.3.rs-6688070/v1`) |
+| [**explainable-scene-recognition**](https://github.com/matiur-rahman1/explainable-scene-recognition) | *Eng. Appl. Artif. Intell.* (Elsevier, SCIE Q1 · Submitted) | Strict-FP32 5-backbone scene XAI benchmark, **VG-LayerCAM** & **SAC-PGD-AT** (AutoAttack) |
+| [**geocalib-tta-vlm**](https://github.com/matiur-rahman1/geocalib-tta-vlm) | *Applied Intelligence* (Springer, SCIE Q2 · Submitted) | Training-free **GeoCalib-TTA** for CLIP/OpenCLIP/SigLIP calibration & OOD safety |
+| [**wavegate-cp-remote-sensing**](https://github.com/matiur-rahman1/wavegate-cp-remote-sensing) | *Signal, Image & Video Processing* (Springer, SCIE · Submitted) | Orthonormal 2D Haar **WaveGate** (+2.7% params) & shift-stratified conformal prediction |
+| [**xai-sensor-corruptions-benchmark**](https://github.com/matiur-rahman1/xai-sensor-corruptions-benchmark) | *Preprints.org* (`10.20944/preprints202612.2124.v1`) | 540-setting sensor-corrupted attribution benchmark & **MS-NAS** rank-consensus stabilizer |
+| [**cwru-dualdomain-xai-fault-diagnosis**](https://github.com/matiur-rahman1/cwru-dualdomain-xai-fault-diagnosis) | *Research Square* (`10.21203/rs.3.rs-12124442/v1`) | Leakage-free 1D+2D STFT **DDCF-Net** down to -6 dB SNR with Grad-CAM faithfulness |
+| [**biomedical-calibration-xai-benchmark**](https://github.com/matiur-rahman1/biomedical-calibration-xai-benchmark) | *Zenodo* (`10.5281/zenodo.25186879`) | MedMNIST v2 uncertainty calibration (ECE, NLL, AURC) vs. attribution faithfulness |
+| [**causal-lens**](https://github.com/matiur-rahman1/causal-lens) | *Research Square* (`10.21203/rs.3.rs-6688070/v1`) | Automated causal discovery (IPW/AIPW/CATE) in noisy datasets |
+| [**Phishing Detection XAI (JCS 2025)**](https://doi.org/10.32604/jcs.2025.074737) | *Journal of Cyber Security* (Published) | Peer-reviewed article (Vol. 7, pp. 675-691), SHAP/LIME mapped to GDPR/PIPL/EU AI Act |
+
+### Selected Engineering & Simulation Projects
+
+| Project | Stack | Highlights |
+|---|---|---|
+| [**arduino-unity-adaptive-day-night-weather**](https://github.com/matiur-rahman1/arduino-unity-adaptive-day-night-weather) | Arduino UNO · Unity 3D (C#/C++) | BEng Thesis (Graded Excellent): live LDR & DHT22 sensor stream driving 3D lighting & weather |
+| [**explain-my-prediction**](https://github.com/matiur-rahman1/explain-my-prediction) | Python · SHAP · Streamlit | Interactive clinical tabular XAI app computing local and global SHAP attributions |
+| [**code-agent**](https://github.com/matiur-rahman1/code-agent) | Python · LLM Agents · PlantUML | Automated repository analyzer generating code reviews and PlantUML architecture diagrams |
+| [**CareBridge-Hospital-Clinic-Management-System**](https://github.com/matiur-rahman1/CareBridge-Hospital-Clinic-Management-System) | Python · Django · React | Full-stack hospital & clinic platform with REST APIs and scheduling workflows |
+| [**StockSense**](https://github.com/matiur-rahman1/StockSense) | Python · Streamlit · Analytics | Modular inventory monitoring and demand analytics dashboard |
 
 ---
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-matiurrahman1353%40gmail.com-f59e0b?style=for-the-badge&logo=gmail&logoColor=0d1117)](mailto:matiurrahman1353@gmail.com)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--1525--2879-a6ce39?style=for-the-badge&logo=orcid&logoColor=0d1117)](https://orcid.org/0009-0002-1525-2879)
+[![Email](https://img.shields.io/badge/Email-matiurrahman%40stmail.ntu.edu.cn-f59e0b?style=for-the-badge&logo=minutemailer&logoColor=0d1117)](mailto:matiurrahman@stmail.ntu.edu.cn)
 [![Nantong University](https://img.shields.io/badge/BEng%20CS%26T-Nantong%20University-161b22?style=for-the-badge&logo=academia&logoColor=f59e0b)](https://github.com/matiur-rahman1)
-[![Chinese Proficiency](https://img.shields.io/badge/Chinese%20Proficiency%20Cert.-246%2F300%20(HSK%204)-161b22?style=for-the-badge&logo=googletranslate&logoColor=38bdf8)](https://github.com/matiur-rahman1)
+[![Chinese Proficiency](https://img.shields.io/badge/HSK%20Level%204-246%2F300-161b22?style=for-the-badge&logo=googletranslate&logoColor=38bdf8)](https://github.com/matiur-rahman1)
 
 </div>

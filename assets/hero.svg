@@ -110,18 +110,21 @@
   <text x="290" y="138" fill="url(#goldGrad)" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">AI Researcher &amp; Software Engineer</text>
 
   <text x="290" y="172" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">BEng in Computer Science &amp; Technology · Nantong University, China (2022–2026)</text>
-  <text x="290" y="195" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">Software Development Intern @ Daffodil Software Limited</text>
-  <text x="290" y="218" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="13">Focus: Explainable Deep Learning · Adversarial Robustness · Full-Stack Systems</text>
+  <text x="290" y="195" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">Software Developer @ Daffodil Software Limited · Dhaka, Bangladesh</text>
+  <text x="290" y="218" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="13">Focus: Explainable AI · Vision-Language Models · Sensor Fusion &amp; Robustness</text>
 
   <g transform="translate(290, 240)">
     <rect class="stat-card" x="0" y="0" width="118" height="68" rx="10" fill="#161b22" stroke="#f59e0b" stroke-width="1.2"/>
-    \g<1>11\g<2>
+    <text x="15" y="31" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">17</text>
+    <text x="15" y="52" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">Public Repos</text>
 
     <rect class="stat-card stat-2" x="130" y="0" width="118" height="68" rx="10" fill="#161b22" stroke="#38bdf8" stroke-width="1.2"/>
-    \g<1>96\g<2>
+    <text x="145" y="31" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">96</text>
+    <text x="145" y="52" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">Yearly Contribs</text>
 
     <rect class="stat-card stat-3" x="260" y="0" width="118" height="68" rx="10" fill="#161b22" stroke="#10b981" stroke-width="1.2"/>
-    \g<1>85\g<2>
+    <text x="275" y="31" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">85</text>
+    <text x="275" y="52" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600">Total Commits</text>
 
     <rect class="stat-card stat-4" x="390" y="0" width="194" height="68" rx="10" fill="#161b22" stroke="#fbbf24" stroke-width="1.4"/>
     <text x="405" y="29" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800">246 / 300</text>
